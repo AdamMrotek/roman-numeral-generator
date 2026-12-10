@@ -8,7 +8,7 @@ npm test        # compile and run the tests
 npm run bench   # compare speed with greedy subtraction
 ```
 
-For the browser, run `npm run build`, and open `index.html`.
+Browser: `npm run build`, then `npx serve`.
 
 ## Approach
 
